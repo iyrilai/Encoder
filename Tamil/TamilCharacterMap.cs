@@ -1,22 +1,22 @@
-﻿namespace TamilEncoder
+﻿namespace Iyrilai.Encoder.Tamil;
+
+internal sealed class TamilCharacterMap
 {
-    internal sealed class TamilCharater
-    {
-        public static string[] TamilUnicode { get; } = {
-            //fix vada mozhi
+    public static string[] TamilUnicode { get; } = {
+            // Vada mozhi EZHUTHUKAL
             "ஸ்ரீ", //sri have 4 unicode
 
             "க்ஷா", "க்ஷி", "க்ஷீ", "க்ஷு", "க்ஷூ", "க்ஷெ", "க்ஷே", "க்ஷை", "க்ஷொ", "க்ஷோ", "க்ஷௌ",
 
             "க்ஷ்", "க்ஷ",
 
-            //Tamil UIR EZHUTHUKAL In Unicode
+            // Tamil UIR EZHUTHUKAL In Unicode
            "அ", "ஆ", "இ", "ஈ", "உ", "ஊ", "எ", "ஏ", "ஐ", "ஒ", "ஓ", "ஔ",
 
-            //Tamil MEI EZHUTHUKAL In Unicode
+            // Tamil MEI EZHUTHUKAL In Unicode
            "க்", "ங்", "ச்", "ஞ்", "ட்", "ண்", "த்", "ந்", "ப்", "ம்", "ய்", "ர்", "ல்", "வ்", "ழ்", "ள்", "ற்", "ன்",
 
-            //Tamil UIR MEI EZHUTHUKAL In Unicode
+            // Tamil UIR MEI EZHUTHUKAL In Unicode
            "கா", "கி", "கீ", "கு", "கூ", "கெ", "கே", "கை", "கொ", "கோ", "கௌ",
            "ஙா", "ஙி", "ஙீ", "ஙு", "ஙூ", "ஙெ", "ஙே", "ஙை", "ஙொ", "ஙோ", "ஙௌ",
            "சா", "சி", "சீ", "சு", "சூ", "செ", "சே", "சை", "சொ", "சோ", "சௌ",
@@ -38,16 +38,13 @@
 
            "க", "ங", "ச", "ஞ", "ட", "ண", "த", "ந", "ப", "ம", "ய", "ர", "ல", "வ", "ழ", "ள", "ற", "ன",
 
-           "ஃ", //Aitha ezhuthu in Unicode
+           "ஃ", // Aitha ezhuthu in Unicode
 
-            //Tamil enkal(numbers)
+            // Tamil enkal(numbers)
 
            "௦", "௧", "௨","௩", "௪", "௫", "௬", "௭", "௮", "௯", "௰", "௲",
 
-            //Vada mozhi Unicode
-
-
-
+            // Vada mozhi Unicode
            "ஜ்", "ஷ்", "ஸ்", "ஹ்", "ஶ்",
 
            "ஜா", "ஜி", "ஜீ", "ஜு", "ஜூ", "ஜெ", "ஜே", "ஜை", "ஜொ", "ஜோ", "ஜௌ",
@@ -60,21 +57,20 @@
 
         };
 
-        public static string[] TSCII { get; } = {
-            //fix vada mozhi
+    public static string[] TSCII { get; } = {
             "‚", // sri
 
             "‡¡", "‡¢", "‡£", "‡¤", "‡¥", "¦‡", "§‡", "¨‡", "¦‡¡", "§‡¡", "¦‡ª",
 
              "Œ","‡",
 
-            //Tamil UIR EZHUTHUKAL In TSCII
+            // Tamil UIR EZHUTHUKAL In TSCII
            "«", "¬", "þ", "®", "¯", "°", "±", "²", "³", "´", "µ", "´ª",
 
-            //Tamil MEI EZHUTHUKAL In TSCII
+            // Tamil MEI EZHUTHUKAL In TSCII
            "ì", "í", "î", "ï", "ð", "ñ", "ò", "ó", "ô", "õ", "ö", "÷", "ø", "ù", "ú", "û", "ü", "ý",
 
-            //Tamil UIR MEI EZHUTHUKAL In TSCII
+            // Tamil UIR MEI EZHUTHUKAL In TSCII
            "¸¡", "¸¢", "¸£", "Ì", "Ü", "¦¸", "§¸", "¨¸", "¦¸¡", "§¸¡", "¦¸ª",
            "¹¡", "¹¢", "¹£", "ÿ", "›", "¦¹", "§¹", "¨¹", "¦¹¡", "§¹¡", "¦¹ª",
            "º¡", "º¢", "º£", "Í", "Ý", "¦º", "§º", "¨º", "¦º¡", "§º¡", "¦ºª",
@@ -96,13 +92,13 @@
 
            "¸", "¹", "º", "»", "¼", "½", "¾", "¿", "À", "Á", "Â", "Ã", "Ä", "Å", "Æ", "Ç", "È", "É",
 
-           "·", //Aitha ezhuthu TSCII
+           "·", // Aitha ezhuthu TSCII
 
-            //Tamil numbers TSCII
+            // Tamil numbers TSCII
            "0", "¸", "¯", "", "", "Õ", "•", "±", "«", "˜", "Â", "Ÿ",
 
 
-            //Vada mozhi TSCII
+            // Vada mozhi TSCII
 
            "ˆ", "‰", "Š", "‹", "‰",
 
@@ -111,24 +107,24 @@
            "…¡", "…¢", "…£", "…¤", "…¥", "¦…", "§…", "¨…", "¦…¡", "§…¡", "¦…ª",
            "†¡", "†¢", "†£", "†¤", "†¥", "¦†", "§†", "¨†", "¦†¡", "§†¡", "¦†ª",
 
-           "ę", "„", "…", "†", 
+           "ę", "„", "…", "†",
 
         };
 
-        public static string[] TACE16 { get; } = {
-            "", //sri
+    public static string[] TACE16 { get; } = {
+            "", // sri
 
             "", "", "", "", "", "", "", "", "", "", "",
 
             "", "",
 
-            //Tamil UIR EZHUTHUKAL In TACE16
+            // Tamil UIR EZHUTHUKAL In TACE16
            "", "", "", "", "", "", "", "", "", "", "", "",
 
-            //Tamil MEI EZHUTHUKAL In TACE16
+            // Tamil MEI EZHUTHUKAL In TACE16
            "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "",
 
-            //Tamil UIR MEI EZHUTHUKAL In TACE16
+            // Tamil UIR MEI EZHUTHUKAL In TACE16
            "", "", "", "", "", "", "", "", "", "", "",
            "", "", "", "", "", "", "", "", "", "", "",
            "", "", "", "", "", "", "", "", "", "", "",
@@ -150,16 +146,13 @@
 
            "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "",
 
-           "", //Aitha ezhuthu in TACE16
+           "", // Aitha ezhuthu in TACE16
 
-            //Tamil enkal(numbers)
+            // Tamil enkal(numbers)
 
            "", "", "","", "", "", "", "", "", "", "", "",
 
-            //Vada mozhi TACE16
-
-
-
+            // Vada mozhi TACE16
            "", "", "", "", "",
 
            "", "", "", "", "", "", "", "", "", "", "",
@@ -171,5 +164,4 @@
            "", "", "", "",
 
         };
-    }
 }

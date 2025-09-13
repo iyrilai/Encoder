@@ -1,2 +1,0 @@
-namespace Iyrilai.Encoder.Tamil;
-
